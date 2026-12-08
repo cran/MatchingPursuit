@@ -386,6 +386,69 @@ map</a></li>
 <li><a href="#step-4---optional-empi-based-decomposition" id="toc-step-4---optional-empi-based-decomposition">Step 4 - Optional
 EMPI-based decomposition</a></li>
 </ul></li>
+<li><a href="#electroencephalogram-eeg-analysis" id="toc-electroencephalogram-eeg-analysis"><span class="toc-section-number">7</span> Electroencephalogram (EEG)
+analysis</a>
+<ul>
+<li><a href="#step-1---reading-eeg-data" id="toc-step-1---reading-eeg-data">Step 1 - Reading EEG data</a></li>
+<li><a href="#step-2---filtering" id="toc-step-2---filtering">Step 2 -
+Filtering</a></li>
+<li><a href="#step-3---resampling" id="toc-step-3---resampling">Step 3 -
+Resampling</a></li>
+<li><a href="#step-4---montage-construction" id="toc-step-4---montage-construction">Step 4 - Montage
+construction</a></li>
+<li><a href="#step-5---mp-decomposition" id="toc-step-5---mp-decomposition">Step 5 - MP decomposition</a></li>
+<li><a href="#step-6---time-frequency-map" id="toc-step-6---time-frequency-map">Step 6 - Time-frequency
+map</a></li>
+<li><a href="#step-7---displaying-eeg-signals-using-plot-optional" id="toc-step-7---displaying-eeg-signals-using-plot-optional">Step 7 -
+Displaying EEG signals using <code>plot()</code> (optional)</a></li>
+</ul></li>
+<li><a href="#electrocardiography-ecg-analysis" id="toc-electrocardiography-ecg-analysis"><span class="toc-section-number">8</span> Electrocardiography (ECG)
+analysis</a>
+<ul>
+<li><a href="#step-1---reading-ecg-data" id="toc-step-1---reading-ecg-data">Step 1 - Reading ECG data</a></li>
+<li><a href="#step-2---mp-decomposition" id="toc-step-2---mp-decomposition">Step 2 - MP decomposition</a></li>
+<li><a href="#step-3---time-frequency-map-1" id="toc-step-3---time-frequency-map-1">Step 3 - Time-frequency
+map</a></li>
+<li><a href="#step-4---ecg-printout-optional" id="toc-step-4---ecg-printout-optional">Step 4 - ECG printout
+(optional)</a></li>
+</ul></li>
+<li><a href="#sparse-decomposition-of-a-synthetic-multicomponent-signal" id="toc-sparse-decomposition-of-a-synthetic-multicomponent-signal"><span class="toc-section-number">9</span> Sparse decomposition of a synthetic
+multicomponent signal</a></li>
+<li><a href="#the-matching-pursuit-algorithm-in-a-nutshell" id="toc-the-matching-pursuit-algorithm-in-a-nutshell"><span class="toc-section-number">10</span> The Matching Pursuit algorithm in a
+nutshell</a></li>
+<li><a href="#the-orthogonal-matching-pursuit-algorithm-in-a-nutshell" id="toc-the-orthogonal-matching-pursuit-algorithm-in-a-nutshell"><span class="toc-section-number">11</span> The Orthogonal Matching Pursuit
+algorithm in a nutshell</a></li>
+<li><a href="#comparison-of-mp-and-omp" id="toc-comparison-of-mp-and-omp"><span class="toc-section-number">12</span> Comparison of MP and OMP</a></li>
+<li><a href="#pure-r-implementation-of-the-mp-and-omp-algorithms" id="toc-pure-r-implementation-of-the-mp-and-omp-algorithms"><span class="toc-section-number">13</span> Pure R implementation of the MP and
+OMP algorithms</a>
+<ul>
+<li><a href="#core-mp-and-omp-functions" id="toc-core-mp-and-omp-functions">Core MP and OMP functions</a></li>
+<li><a href="#high-level-decomposition-interface" id="toc-high-level-decomposition-interface">High-level decomposition
+interface</a></li>
+<li><a href="#gabor-dictionary-preparation" id="toc-gabor-dictionary-preparation">Gabor dictionary
+preparation</a></li>
+<li><a href="#reading-the-gabor-dictionary" id="toc-reading-the-gabor-dictionary">Reading the Gabor
+dictionary</a></li>
+<li><a href="#iterative-gabor-atom-selection" id="toc-iterative-gabor-atom-selection">Iterative Gabor atom
+selection</a></li>
+<li><a href="#validation-using-a-synthetic-sparse-signal" id="toc-validation-using-a-synthetic-sparse-signal">Validation using a
+synthetic sparse signal</a></li>
+<li><a href="#relationship-between-mp-matrix-omp-matrix-mp-gabor-omp-gabor-and-empi-backends" id="toc-relationship-between-mp-matrix-omp-matrix-mp-gabor-omp-gabor-and-empi-backends">Relationship
+between MP-Matrix, OMP-Matrix, MP-Gabor, OMP-Gabor, and EMPI
+backends</a></li>
+</ul></li>
+<li><a href="#xml-based-atom-dictionary-specification" id="toc-xml-based-atom-dictionary-specification"><span class="toc-section-number">14</span> XML-based atom dictionary
+specification</a>
+<ul>
+<li><a href="#number-of-window-positions" id="toc-number-of-window-positions">Number of window positions</a></li>
+<li><a href="#number-of-frequency-bins" id="toc-number-of-frequency-bins">Number of frequency bins</a></li>
+<li><a href="#the-total-number-of-atoms" id="toc-the-total-number-of-atoms">The total number of atoms</a></li>
+<li><a href="#multiple-block-dictionaries" id="toc-multiple-block-dictionaries">Multiple-block
+dictionaries</a></li>
+</ul></li>
+<li><a href="#xml-based-atom-dictionary-generator" id="toc-xml-based-atom-dictionary-generator"><span class="toc-section-number">15</span> XML-based atom dictionary
+generator</a></li>
+<li><a href="#bibliography" id="toc-bibliography">Bibliography</a></li>
 </ul>
 </div>
 
@@ -404,7 +467,7 @@ border-radius: 6px; }
 <h2><span class="header-section-number">1</span> R version and
 generation time</h2>
 <pre><code>## R version:    4.6.2
-## Generated on: 24-listopad-2026</code></pre>
+## Generated on: 08-grudzień-2026</code></pre>
 </div>
 <div id="loading-the-package" class="section level2" number="2">
 <h2><span class="header-section-number">2</span> Loading the
@@ -483,7 +546,24 @@ program (or <strong>EMPI</strong> for short), see <span class="citation">Róża�
 directory. The function downloads the EMPI program in a version
 compatible with the operating system used (Windows, Linux, MacOS
 ARM64).</p>
-<p>First, the user can check where EMPI will be downloaded from.</p>
+<p>The current version of MatchingPursuit uses EMPI version 1.0.4, for
+which no precompiled macOS x86_64 binary is available. This limitation
+affects only the optional EMPI backend. All native R implementations
+remain fully functional on this platform.</p>
+<p>First, the user can check where EMPI will be downloaded from. The
+<code>empi_locate()</code> function automatically detects the operating
+system and returns the download URL and archive name for the
+corresponding precompiled EMPI 1.0.4 binary. Binaries are available for
+the following platforms:</p>
+<ul>
+<li>Windows (x86_64),</li>
+<li>Linux (x86_64),</li>
+<li>macOS (ARM64, Apple Silicon).</li>
+</ul>
+<p>If no compatible binary is available (e.g., on macOS x86_64), the
+function displays an informative message and returns NULL invisibly.
+This limitation affects only the optional EMPI backend; all four native
+R implementations remain available.</p>
 <div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" tabindex="-1"></a><span class="fu">empi_locate</span>()</span>
 <span id="cb3-2"><a href="#cb3-2" tabindex="-1"></a><span class="do">## $url</span></span>
 <span id="cb3-3"><a href="#cb3-3" tabindex="-1"></a><span class="do">## [1] &quot;https://github.com/develancer/empi/releases/download/1.0.4/empi-1.0.4-windows-x64.zip&quot;</span></span>
@@ -494,13 +574,11 @@ ARM64).</p>
 verification rules prohibit automatic binary downloads. Therefore, this
 function cannot be executed while generating this vignette.</p>
 <div class="sourceCode" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" tabindex="-1"></a><span class="co"># empi_install()</span></span></code></pre></div>
-<p>The user can check whether the EMPI program is installed; if not, an
-error message is displayed indicating that installation is required.</p>
-<div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" tabindex="-1"></a><span class="fu">tryCatch</span>(</span>
-<span id="cb5-2"><a href="#cb5-2" tabindex="-1"></a>  <span class="fu">empi_check</span>(),</span>
-<span id="cb5-3"><a href="#cb5-3" tabindex="-1"></a>  <span class="at">error =</span> <span class="cf">function</span>(e) <span class="fu">message</span>(<span class="fu">conditionMessage</span>(e))</span>
-<span id="cb5-4"><a href="#cb5-4" tabindex="-1"></a>)</span>
-<span id="cb5-5"><a href="#cb5-5" tabindex="-1"></a><span class="do">## [1] &quot;C:\\Users\\Artur\\AppData\\Local/R/cache/R/MatchingPursuit/empi/empi.exe&quot;</span></span></code></pre></div>
+<p>The user can check whether the EMPI program is installed. If EMPI is
+not installed or is unavailable for the current platform, an appropriate
+message is displayed.</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" tabindex="-1"></a><span class="fu">empi_check</span>()</span>
+<span id="cb5-2"><a href="#cb5-2" tabindex="-1"></a><span class="do">## [1] &quot;C:\\Users\\Artur\\AppData\\Local/R/cache/R/MatchingPursuit/empi/empi.exe&quot;</span></span></code></pre></div>
 <p><a href="#top">Back to menu</a></p>
 </div>
 <div id="quick-start" class="section level2" number="6">
@@ -668,6 +746,7 @@ object from the <code>empi_execute()</code> has been generated in
 advance and included in the package as <code>rds</code> file. In the
 next chunk, the <code>plot()</code> and <code>tf_map()</code> functions
 use this file as input.</p>
+</div>
 <p>Notice the <code>empi_options</code> parameter in the
 <code>empi_execute()</code> function. You can omit this parameter, and
 the EMPI program will run with the default values set in the function
@@ -693,6 +772,8 @@ The T-F map is similar to the previous one, although some differences in
 atom selection can be observed. The decomposition reduces the residual
 energy by 92.69% relative to the original signal energy.</p>
 <p><a href="#top">Back to menu</a></p>
+</div>
+</div>
 <div id="electroencephalogram-eeg-analysis" class="section level2" number="7">
 <h2><span class="header-section-number">7</span> Electroencephalogram
 (EEG) analysis</h2>
@@ -1957,10 +2038,8 @@ long atom scales have relatively few positions that are fully contained
 within the signal boundaries.</p>
 <p><a href="#top">Back to menu</a></p>
 </div>
-<div id="bibliography" class="section level2" number="16">
-<h2><span class="header-section-number">16</span> Bibliography</h2>
-</div>
-</div>
+<div id="bibliography" class="section level2 unnumbered">
+<h2 class="unnumbered">Bibliography</h2>
 <div id="refs" class="references csl-bib-body hanging-indent">
 <div id="ref-Durka-2007" class="csl-entry">
 Durka, P. 2007. <em><span class="nocase">Matching Pursuit and
@@ -1994,7 +2073,6 @@ Computers</em>, 40–44. <a href="https://doi.org/10.1109/ACSSC.1993.342465">htt
 Różański, P. T. 2024. <span>“<span class="nocase">empi: GPU-Accelerated
 Matching Pursuit with Continuous Dictionaries</span>.”</span> <em>ACM
 Transactions on Mathematical Software</em> 50 (3): 1–17. <a href="https://doi.org/10.1145/3674832">https://doi.org/10.1145/3674832</a>.
-</div>
 </div>
 </div>
 </div>
